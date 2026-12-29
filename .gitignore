@@ -1,0 +1,19 @@
+# MounRiver Studio / Eclipse 构建产物
+# 注意：Debug/ 是官方调试支持源码目录（debug.c / debug.h），不能忽略
+.settings/
+.metadata/
+obj/
+*.o
+*.d
+*.su
+*.bak
+*.tmp
+
+# 本地日志
+*.log
+
+# 操作系统与编辑器
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
